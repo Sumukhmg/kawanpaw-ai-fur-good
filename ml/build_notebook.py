@@ -45,22 +45,27 @@ from sklearn.linear_model import LogisticRegression, Ridge
 from sklearn.metrics import brier_score_loss, log_loss, roc_auc_score, average_precision_score, roc_curve
 from sklearn.ensemble import IsolationForest
 
-# Auto-detect Kaggle input path across runtime versions (rglob fallback guarantees match)
-search_roots = [pathlib.Path("/kaggle/input"), pathlib.Path("../data/petfinder")]
-pf_candidates = []
-paw_candidates = []
-for root in search_roots:
-    if root.exists():
-        for p in root.rglob("train.csv"):
-            ps = str(p).lower()
-            if "pawpularity" in ps:
-                paw_candidates.append(p)
-            elif "adoption" in ps:
-                pf_candidates.append(p)
-print("Discovered adoption train.csv:", pf_candidates)
-print("Discovered pawpularity train.csv:", paw_candidates)
-pf_path = pf_candidates[0]
-paw_path = paw_candidates[0] if paw_candidates else None
+# Instant exact-path lookup (avoids scanning 70,000+ image files on Kaggle FUSE mounts!)
+DIRECT_ADOPTION = [
+    pathlib.Path("/kaggle/input/competitions/petfinder-ai-fur-good/petfinder-adoption-prediction/train/train.csv"),
+    pathlib.Path("/kaggle/input/petfinder-ai-fur-good/petfinder-adoption-prediction/train/train.csv"),
+    pathlib.Path("../data/petfinder/petfinder-adoption-prediction/train/train.csv"),
+]
+DIRECT_PAW = [
+    pathlib.Path("/kaggle/input/competitions/petfinder-ai-fur-good/petfinder-pawpularity-score/train.csv"),
+    pathlib.Path("/kaggle/input/petfinder-ai-fur-good/petfinder-pawpularity-score/train.csv"),
+    pathlib.Path("../data/petfinder/petfinder-pawpularity-score/train.csv"),
+]
+pf_path = next((p for p in DIRECT_ADOPTION if p.exists()), None)
+paw_path = next((p for p in DIRECT_PAW if p.exists()), None)
+if pf_path is None:
+    # Print shallow listing (depth <= 2) for instant debugging if mount layout changed
+    ki = pathlib.Path("/kaggle/input")
+    if ki.exists():
+        print("Shallow /kaggle/input:", [str(p) for p in sorted(ki.glob("*/*"))[:20]])
+    raise FileNotFoundError("Could not locate petfinder-adoption-prediction/train/train.csv")
+print("Using adoption train.csv:", pf_path)
+print("Using pawpularity train.csv:", paw_path)
 
 df = pd.read_csv(pf_path)
 print(f"Loaded {len(df):,} listings | {df['RescuerID'].nunique():,} unique RescuerIDs")
