@@ -1,35 +1,35 @@
 1
-00:00:00,000 --> 00:00:14,360
-A lonely Donate Now button rarely sparks giving, and paid AI APIs burn more than micro-gifts raise. Meet KawanPaw: a zero-cost, browser-first fundraising engine for PetFinder.my running four validated ML models locally.
+00:00:00,000 --> 00:00:16,899
+A lonely Donate Now button rarely sparks giving. Meet KawanPaw: a zero-cost browser AI fundraising engine for PetFinder.my running four validated ML models locally.
 
 2
-00:00:14,360 --> 00:00:33,271
-In Kindred Studio, drop any fresh pet photo. Canvas checks security, sharpness, and dHash right on device with zero bytes uploaded. MobileNetV3 ONNX runs locally in WebAssembly, matches a real shelter friend, and renders a shareable digital Advocate Card at zero generation cost.
+00:00:16,899 --> 00:00:35,760
+In Kindred Studio, drop any fresh pet photo. Canvas checks security and sharpness with zero bytes uploaded. MobileNetV3 runs locally, matches a real shelter friend, and creates a free digital Advocate Card.
 
 3
-00:00:33,271 --> 00:00:56,002
-Instead of shipping broken quantization, our fidelity gate caught that dynamic and static INT8 collapsed MobileNetV3 cosine similarity to under 0.08. So we ship verified FP32 at 3 milliseconds with 95 percent pet-gate recall. CSLS de-hubbing cuts match skewness in half and boosts catalog coverage to 92.5 percent.
+00:00:35,760 --> 00:00:55,079
+Our fidelity gate caught that dynamic and static INT8 broke MobileNetV3. So we ship verified FP32 at 3 ms with 95.2% pet-gate recall. CSLS de-hubbing cuts skewness in half.
 
 4
-00:00:56,002 --> 00:01:16,851
-Behind every card sits CareRunway, a 3.2 kilobyte discrete-time survival model respecting PetFinder's real 91-to-100-day censoring gap. Trained with RescuerID-disjoint five-fold validation, it hits 0.73 AUC and 0.009 calibration error, with exact Python to JavaScript parity.
+00:00:55,079 --> 00:01:15,209
+CareRunway is a 3.2 KB survival model respecting PetFinder's [91, 100] day censoring gap. On RescuerID-disjoint CV, it hits 0.7294 AUC and 0.0092 ECE with exact Python-JS parity.
 
 5
-00:01:16,851 --> 00:01:33,950
-Global conformal buffers let abundant puppies mask vulnerable animals. Mondrian split-conformal calibration stratified by species, age, and injury lifts Cat Baby Healthy coverage from 85.8 to 90.0 percent and tightens reliability across all cohorts.
+00:01:15,209 --> 00:01:31,660
+Global conformal buffers let puppies mask vulnerable animals. Mondrian calibration lifts Cat Baby Healthy coverage from 85.8% to 90.0% across cohorts.
 
 6
-00:01:33,950 --> 00:01:55,921
-FairMatch replicates Karlan and List's 50,083-donor field experiment, exposing that blanket 2x and 3x match ratios add zero significant lift over 1x. Targeting the top 20 percent via a two-part hurdle model boosts ROI by 79 percent, and a live equity slider keeps long-stay dogs visible via a two-line HTML embed.
+00:01:31,660 --> 00:01:50,169
+FairMatch replicates Karlan & List's 50,083-donor RCT, showing 2x and 3x matches add zero extra lift over 1x. Targeting the top 20% boosts ROI by 79%, with a live equity slider.
 
 7
-00:01:55,921 --> 00:02:18,850
-Corporate sponsors will not fund bot-drained pools. TrustShield audits real PetFinder duplicates and guards against unseen slow-drip stealth bots using Benjamini-Hochberg FDR control. It reaches 0.662 PR-AUC versus 0.031 naive, cutting legitimate shelter false flags from 7.8 percent down to 0.56 percent.
+00:01:50,169 --> 00:02:08,049
+Sponsors won't fund bot farms. TrustShield blocks unseen stealth bots with BH-FDR control: 0.662 PR-AUC vs 0.031 naive, cutting shelter false flags from 7.8% down to 0.56%.
 
 8
-00:02:18,850 --> 00:02:38,028
-All three tabular models total 13 kilobytes, and we openly disclose our pinned WebAssembly runtime. Static hosting stays at zero dollars per month through 10,000 monthly users and five dollars capped at 100,000 users, versus up to 3,025 dollars for server GPU APIs.
+00:02:08,049 --> 00:02:26,462
+All three tabular models total 13.1 KB, with our WASM runtime openly disclosed. Hosting is $0/mo through 10k MAU and $5/mo at 100k MAU vs up to $3,025 on GPU APIs.
 
 9
-00:02:38,028 --> 00:02:51,426
-KawanPaw is live, open-source under MIT, completely offline-capable after first cache, with zero live scraping of PetFinder.my. Try your own pet photo at kawanpaw-live.vercel.app. Thank you for watching.
+00:02:26,462 --> 00:02:43,179
+KawanPaw is live, open-source under MIT, works offline after caching, with zero live scraping of PetFinder.my. Try it at kawanpaw-live.vercel.app. Thank you for watching.
