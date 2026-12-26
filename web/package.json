@@ -1,0 +1,21 @@
+{
+  "name": "kawanpaw-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KawanPaw — Zero-cost browser-first digital fundraising engine for PetFinder.my AI Fur Good",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "parity": "node scripts/verify_parity.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.21.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}

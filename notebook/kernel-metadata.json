@@ -1,0 +1,15 @@
+{
+  "id": "sumukhmg35/kawanpaw-zero-cost-browser-ai-fundraising",
+  "title": "KawanPaw — Zero-Cost Browser AI Fundraising",
+  "code_file": "kawanpaw_ai_fur_good.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": ["petfinder-ai-fur-good"],
+  "kernel_sources": [],
+  "model_sources": []
+}

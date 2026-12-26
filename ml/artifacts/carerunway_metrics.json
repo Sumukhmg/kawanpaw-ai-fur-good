@@ -1,0 +1,317 @@
+{
+  "dataset": "petfinder-adoption-prediction (train.csv inside petfinder-ai-fur-good)",
+  "n_rows": 14993,
+  "n_unique_rescuers": 5595,
+  "n_connected_groups": 5592,
+  "leakage_audit": {
+    "total_rows": 14993,
+    "rows_with_leak_tokens": 1649,
+    "pct_rows_with_leak_tokens": 11.0,
+    "mean_speed_with_leak": 2.464,
+    "mean_speed_without_leak": 2.523,
+    "speed_dist_with_leak": {
+      "0": 72,
+      "1": 338,
+      "2": 417,
+      "3": 397,
+      "4": 425
+    }
+  },
+  "models": {
+    "km_baseline": {
+      "ibs_4horizon": 0.16428,
+      "mean_horizon_auc": 0.4991,
+      "long_stay_auc": 0.4997,
+      "long_stay_brier": 0.20157,
+      "long_stay_logloss": 0.59289,
+      "long_stay_ece": 0.0,
+      "qwk_sanity_only": 0.0,
+      "mean_exp_days": 58.44,
+      "brier_per_horizon": [
+        0.0266,
+        0.17895,
+        0.24999,
+        0.20157
+      ],
+      "auc_per_horizon": [
+        0.4974,
+        0.4996,
+        0.4997,
+        0.4997
+      ]
+    },
+    "browser_student_lr": {
+      "ibs_4horizon": 0.15012,
+      "mean_horizon_auc": 0.6776,
+      "long_stay_auc": 0.7294,
+      "long_stay_brier": 0.17475,
+      "long_stay_logloss": 0.52476,
+      "long_stay_ece": 0.0092,
+      "qwk_sanity_only": 0.2129,
+      "mean_exp_days": 58.5,
+      "brier_per_horizon": [
+        0.02628,
+        0.16972,
+        0.22974,
+        0.17475
+      ],
+      "auc_per_horizon": [
+        0.6579,
+        0.6584,
+        0.6646,
+        0.7294
+      ]
+    },
+    "lgbm_cold_start": {
+      "ibs_4horizon": 0.14655,
+      "mean_horizon_auc": 0.6933,
+      "long_stay_auc": 0.7501,
+      "long_stay_brier": 0.16923,
+      "long_stay_logloss": 0.51062,
+      "long_stay_ece": 0.009,
+      "qwk_sanity_only": 0.2362,
+      "mean_exp_days": 58.27,
+      "brier_per_horizon": [
+        0.02642,
+        0.16671,
+        0.22381,
+        0.16923
+      ],
+      "auc_per_horizon": [
+        0.6606,
+        0.6774,
+        0.685,
+        0.7501
+      ]
+    },
+    "lgbm_full": {
+      "ibs_4horizon": 0.15315,
+      "mean_horizon_auc": 0.677,
+      "long_stay_auc": 0.7356,
+      "long_stay_brier": 0.18744,
+      "long_stay_logloss": 0.55727,
+      "long_stay_ece": 0.11814,
+      "qwk_sanity_only": 0.1961,
+      "mean_exp_days": 70.82,
+      "brier_per_horizon": [
+        0.02683,
+        0.16833,
+        0.23002,
+        0.18744
+      ],
+      "auc_per_horizon": [
+        0.6217,
+        0.671,
+        0.6798,
+        0.7356
+      ]
+    }
+  },
+  "leave_one_state_out": [
+    {
+      "state_id": 41326,
+      "state_name": "Selangor",
+      "n": 8714,
+      "long_stay_auc": 0.7176,
+      "ibs_4horizon": 0.15066,
+      "long_stay_ece": 0.04488
+    },
+    {
+      "state_id": 41401,
+      "state_name": "Kuala Lumpur",
+      "n": 3845,
+      "long_stay_auc": 0.7357,
+      "ibs_4horizon": 0.154,
+      "long_stay_ece": 0.04236
+    },
+    {
+      "state_id": 41327,
+      "state_name": "Pulau Pinang",
+      "n": 843,
+      "long_stay_auc": 0.7182,
+      "ibs_4horizon": 0.13812,
+      "long_stay_ece": 0.05619
+    },
+    {
+      "state_id": 41336,
+      "state_name": "Johor",
+      "n": 507,
+      "long_stay_auc": 0.6694,
+      "ibs_4horizon": 0.17139,
+      "long_stay_ece": 0.11945
+    },
+    {
+      "state_id": 41330,
+      "state_name": "Perak",
+      "n": 420,
+      "long_stay_auc": 0.6054,
+      "ibs_4horizon": 0.14238,
+      "long_stay_ece": 0.06171
+    }
+  ],
+  "mondrian_conformal": {
+    "target_coverage": 0.9,
+    "t_max_days": 180.0,
+    "global_overall_cov": 0.9005,
+    "mondrian_overall_cov": 0.9006,
+    "worst_group_global_cov": 0.845,
+    "worst_group_mondrian_cov": 0.866,
+    "global_mean_bound_days": 170.17,
+    "mondrian_mean_bound_days": 171.78,
+    "subgroups": [
+      {
+        "group": "Cat_Adult_Healthy",
+        "n": 2086,
+        "actual_long_stay_rate": 0.418,
+        "global_cov_90": 0.938,
+        "mondrian_cov_90": 0.9,
+        "global_mean_bound_days": 178.1,
+        "mondrian_mean_bound_days": 176.5,
+        "q_mondrian_days": 113.29
+      },
+      {
+        "group": "Cat_Adult_Injured",
+        "n": 90,
+        "actual_long_stay_rate": 0.456,
+        "global_cov_90": 0.944,
+        "mondrian_cov_90": 0.911,
+        "global_mean_bound_days": 179.0,
+        "mondrian_mean_bound_days": 178.6,
+        "q_mondrian_days": 115.71
+      },
+      {
+        "group": "Cat_Baby_Healthy",
+        "n": 4509,
+        "actual_long_stay_rate": 0.184,
+        "global_cov_90": 0.858,
+        "mondrian_cov_90": 0.9,
+        "global_mean_bound_days": 162.6,
+        "mondrian_mean_bound_days": 170.7,
+        "q_mondrian_days": 128.8
+      },
+      {
+        "group": "Cat_Baby_Injured",
+        "n": 136,
+        "actual_long_stay_rate": 0.221,
+        "global_cov_90": 0.89,
+        "mondrian_cov_90": 0.897,
+        "global_mean_bound_days": 166.9,
+        "mondrian_mean_bound_days": 171.1,
+        "q_mondrian_days": 124.39
+      },
+      {
+        "group": "Cat_Senior_Healthy",
+        "n": 38,
+        "actual_long_stay_rate": 0.316,
+        "global_cov_90": 1.0,
+        "mondrian_cov_90": 0.921,
+        "global_mean_bound_days": 180.0,
+        "mondrian_mean_bound_days": 178.2,
+        "q_mondrian_days": 100.18
+      },
+      {
+        "group": "Cat_Senior_Injured",
+        "n": 2,
+        "actual_long_stay_rate": 0.5,
+        "global_cov_90": 1.0,
+        "mondrian_cov_90": 1.0,
+        "global_mean_bound_days": 180.0,
+        "mondrian_mean_bound_days": 180.0,
+        "q_mondrian_days": 119.04
+      },
+      {
+        "group": "Dog_Adult_Healthy",
+        "n": 2756,
+        "actual_long_stay_rate": 0.407,
+        "global_cov_90": 0.94,
+        "mondrian_cov_90": 0.899,
+        "global_mean_bound_days": 175.8,
+        "mondrian_mean_bound_days": 171.9,
+        "q_mondrian_days": 108.64
+      },
+      {
+        "group": "Dog_Adult_Injured",
+        "n": 162,
+        "actual_long_stay_rate": 0.395,
+        "global_cov_90": 0.957,
+        "mondrian_cov_90": 0.901,
+        "global_mean_bound_days": 177.7,
+        "mondrian_mean_bound_days": 172.3,
+        "q_mondrian_days": 104.83
+      },
+      {
+        "group": "Dog_Baby_Healthy",
+        "n": 4914,
+        "actual_long_stay_rate": 0.228,
+        "global_cov_90": 0.899,
+        "mondrian_cov_90": 0.901,
+        "global_mean_bound_days": 169.9,
+        "mondrian_mean_bound_days": 170.2,
+        "q_mondrian_days": 119.53
+      },
+      {
+        "group": "Dog_Baby_Injured",
+        "n": 97,
+        "actual_long_stay_rate": 0.371,
+        "global_cov_90": 0.845,
+        "mondrian_cov_90": 0.866,
+        "global_mean_bound_days": 173.2,
+        "mondrian_mean_bound_days": 175.4,
+        "q_mondrian_days": 124.67
+      },
+      {
+        "group": "Dog_Senior_Healthy",
+        "n": 175,
+        "actual_long_stay_rate": 0.337,
+        "global_cov_90": 0.914,
+        "mondrian_cov_90": 0.914,
+        "global_mean_bound_days": 174.7,
+        "mondrian_mean_bound_days": 174.4,
+        "q_mondrian_days": 117.15
+      },
+      {
+        "group": "Dog_Senior_Injured",
+        "n": 28,
+        "actual_long_stay_rate": 0.464,
+        "global_cov_90": 0.964,
+        "mondrian_cov_90": 0.964,
+        "global_mean_bound_days": 178.6,
+        "mondrian_mean_bound_days": 178.6,
+        "q_mondrian_days": 116.27
+      }
+    ]
+  },
+  "tail_sensitivity": [
+    {
+      "t_max_days": 120,
+      "mean_exp_days": 50.06,
+      "median_goal_rm": 711.5,
+      "p90_goal_rm": 1479.15,
+      "portfolio_total_k_rm": 13120.7
+    },
+    {
+      "t_max_days": 180,
+      "mean_exp_days": 58.5,
+      "median_goal_rm": 791.0,
+      "p90_goal_rm": 1721.19,
+      "portfolio_total_k_rm": 14921.8
+    },
+    {
+      "t_max_days": 365,
+      "mean_exp_days": 84.53,
+      "median_goal_rm": 1009.97,
+      "p90_goal_rm": 2426.56,
+      "portfolio_total_k_rm": 20475.3
+    }
+  ],
+  "error_analysis": {
+    "false_negatives_missed_long_stay": 1126,
+    "fn_dog_share": 0.489,
+    "fn_mean_age_months": 6.6,
+    "fn_missing_desc_share": 0.001,
+    "false_positives_over_flagged": 1195,
+    "fp_mean_age_months": 22.8,
+    "fp_high_photo_share": 0.282
+  },
+  "browser_model_bytes": 3218
+}

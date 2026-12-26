@@ -1,0 +1,38 @@
+{
+  "disclosure": "Part A is 100% real PetFinder.my train.csv forensics; Part B is clearly labeled adversarial attack holdout (train A+B -> test unseen C+D).",
+  "real_forensics": {
+    "total_listings": 14993,
+    "listings_with_desc_ge40": 13768,
+    "exact_dup_listings": 800,
+    "exact_dup_clusters": 265,
+    "same_rescuer_dup_listings": 787,
+    "cross_rescuer_dup_listings": 13,
+    "cross_rescuer_dup_clusters": 6,
+    "benign_littermate_listings_qty_gt1": 3428,
+    "top_1pct_rescuer_listing_share_pct": 25.37,
+    "median_listings_per_rescuer": 1
+  },
+  "holdout_metrics": {
+    "naive_rule": {
+      "pr_auc": 0.0311,
+      "recall": 0.092,
+      "benign_fpr": 0.0235,
+      "shelter_littermate_fpr": 0.0778
+    },
+    "isolation_forest": {
+      "pr_auc": 0.4031,
+      "roc_auc": 0.9356,
+      "recall_at_1pct_fpr": 0.364
+    },
+    "trustshield_lr_bh_fdr": {
+      "pr_auc": 0.6618,
+      "roc_auc": 0.9721,
+      "recall_at_1pct_fpr": 0.608,
+      "bh_fdr_10_recall": 0.332,
+      "bh_fdr_10_precision": 0.8737,
+      "bh_fdr_10_realized_fdr": 0.1263,
+      "bh_fdr_10_shelter_fpr": 0.0056,
+      "sponsor_rm_saved_per_1k_claims_at_rm2": 16.6
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "KawanPaw — AI Fur Good",
+  "short_name": "KawanPaw",
+  "description": "Zero-cost browser-first digital fundraising engine for PetFinder.my, shelters & rescuers",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0D9488",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "onnx_fp32_mb": 9.712,
+  "onnx_deployed_mb": 9.712,
+  "deployed_precision": "FP32_VERIFIED",
+  "onnx_int8_qdq_mb": 2.64,
+  "qdq_quick_cosine_mean": 0.0759,
+  "qdq_quick_pet_conf_int8": 0.0,
+  "qdq_quick_pet_conf_fp32": 0.8543,
+  "size_reduction_pct": 0.0,
+  "median_latency_fp32_ms": 3.01,
+  "median_latency_int8_ms": 3.0,
+  "n_gallery_pets": 40,
+  "gallery_index_bytes": 298625,
+  "pawpularity_and_quant": {
+    "n_pawpularity_imgs": 208,
+    "fp32_vs_int8_cosine_mean": 1.0,
+    "fp32_vs_int8_cosine_p05": 1.0,
+    "fp32_vs_int8_top5_overlap": 1.0,
+    "fp32_vs_int8_spearman": 1.0,
+    "pet_gate_recall_at_0_35": 88.5,
+    "pet_gate_recall_at_0_20": 95.2,
+    "hubness_raw_cosine": {
+      "hubness_skewness": 1.855,
+      "max_hits_single_pet": 27,
+      "catalog_coverage_pct": 82.5
+    },
+    "hubness_csls_dehubbed": {
+      "hubness_skewness": 0.897,
+      "max_hits_single_pet": 17,
+      "catalog_coverage_pct": 92.5
+    },
+    "pawpularity_rmse_ablation": {
+      "mean_baseline": 18.426,
+      "pixel_cv_only": 18.85,
+      "metadata_12_flags": 19.189,
+      "mobilenetv3_int8_emb": 19.265,
+      "combined_emb_cv_meta": 19.121
+    }
+  }
+}
