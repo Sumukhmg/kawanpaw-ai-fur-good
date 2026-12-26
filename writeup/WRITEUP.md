@@ -71,4 +71,4 @@ Trained on **`petfinder-adoption-prediction/train.csv`** (`14,993` listings, `5,
 2. **FP32 vision payload:** Future work should apply quantization-aware training (QAT) or swap in `EfficientNet-Lite` to achieve a verified `<3 MB` INT8 graph.
 3. **Production anti-abuse:** Pair the client-side `TrustShield` pre-screen with Cloudflare Turnstile + server-side D1 idempotency keys & NGO KYC verification.
 
-**Links:** Live Demo: *`<DEPLOY_URL>`* · GitHub Repo (MIT): *`<GITHUB_URL>`* · YouTube Walkthrough (≤3 min): *`<YOUTUBE_URL>`* · Public Kaggle Notebook: attached under `Project Files`.
+**Links:** Live Demo: https://kawanpaw-live.vercel.app · GitHub Repo (MIT): https://github.com/Sumukhmg/kawanpaw-ai-fur-good · Public Kaggle Notebook: https://www.kaggle.com/code/sumukhmg35/kawanpaw-zero-cost-browser-ai-fundraising · YouTube Walkthrough (≤3 min): *`<UPLOAD writeup/media/kawanpaw_demo.mp4 AND PASTE URL>`*

@@ -61,11 +61,17 @@ interface State {
   convScenario: 'bear' | 'base' | 'bull';
 }
 
-const isEmbed = new URLSearchParams(window.location.search).get('embed') === '1';
+const urlParams = new URLSearchParams(window.location.search);
+const isEmbed = urlParams.get('embed') === '1';
+const rawTab = urlParams.get('tab');
+const initialTab: Tab =
+  rawTab === 'carerunway' || rawTab === 'fairmatch' || rawTab === 'trustshield' || rawTab === 'cost'
+    ? rawTab
+    : 'kindred';
 
 const state: State = {
-  lang: 'en',
-  tab: 'kindred',
+  lang: urlParams.get('lang') === 'ms' ? 'ms' : 'en',
+  tab: initialTab,
   loaded: false,
   offlineReady: false,
   error: null,

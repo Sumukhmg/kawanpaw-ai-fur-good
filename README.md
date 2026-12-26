@@ -57,5 +57,5 @@ uv pip install --python .venv/bin/python kaggle numpy pandas scipy scikit-learn 
 
 ```html
 <div data-kawanpaw-widget data-pet-id="demo-104" data-shelter="SPCA Selangor"></div>
-<script src="https://YOUR-DOMAIN.pages.dev/embed.v1.js" async></script>
+<script src="https://kawanpaw-live.vercel.app/embed.v1.js" async></script>
 ```
